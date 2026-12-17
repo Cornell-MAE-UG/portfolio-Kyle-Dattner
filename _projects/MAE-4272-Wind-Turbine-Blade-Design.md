@@ -3,7 +3,7 @@ layout: project
 title: MAE 4272 Wind Turbine Blade Design
 description: With a team, designed, 3D printed and wind-tunnel tested a small wind turbine blade, using blade element momentum theory to set the twist and chord and comparing the predicted performance with measured power.
 technologies: [Ansys Fluent, Python, LabVIEW, Blade Element Momentum Theory, 3D Printing]
-image: {{ "/assets/images/Blade-Ansys-CFD.png" | relative_url }}
+image: /assets/images/Blade-Ansys-CFD.png
 imagealt: Ansys Fluent pressure and velocity results for a wind turbine blade
 ---
 
